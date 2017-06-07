@@ -1,1 +1,21 @@
-## Installation on CentOS7
+## Installation on CentOS6
+
+Note that some pre-requisites may be missing
+
+* **cmake3** `sudo yum install cmake3`
+* **devtoolset3**, see <https://www.softwarecollections.org/en/scls/rhscl/devtoolset-3/>
+
+>  *     wget https://copr.fedorainfracloud.org/coprs/rhscl/devtoolset-3/repo/epel-6/rhscl-devtoolset-3-epel-6.repo -O /etc/yum.repos.d/rhscl-devtoolset-3-epel-6.repo
+> *    sudo yum install devtoolset-3-gcc-c++
+> *    sudo yum install python27
+> *    .  /opt/rh/python27/enable
+
+* **pip, Cheetah, mako, six**
+> *   wget https://bootstrap.pypa.io/get-pip.py
+> * sudo su 
+> *   .  /opt/rh/python27/enable
+> *   python2.7 get-pip.py
+> *   pip install Cheetah mako six
+
+* **orc** 
+> *  sudo yum install orc-devel
