@@ -2,6 +2,5 @@
 
 ## Installation
 
-### CentOS 7
-
-### gentoo
+* [[CentOS7|InstallationCentOS7]]
+* [[Gentoo|InstallationGentoo]]
